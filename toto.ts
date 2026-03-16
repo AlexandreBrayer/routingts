@@ -1,0 +1,1 @@
+export const unusedLOL = () => 'This is a dummy export to test knip configuration';
