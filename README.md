@@ -45,8 +45,4 @@ npm run check:routes
 # unused  router.ts:13:14
 ```
 
-Exit code 1 si routes inutilisées → prêt pour CI/CD.
-
-## Next.js
-
-Fonctionne nativement. Knip scanne `pages/`, `app/`, `components/` automatiquement.
+Exit code 1 si routes inutilisées
