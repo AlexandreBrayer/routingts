@@ -1,13 +1,13 @@
-import { home, blog, vehicule, multiSlug } from "./router";  
+import { userProfile, productDetail, productList, productReview } from "./router";  
 
-const homeUrl = home();
-console.log(homeUrl); // Output: '/'
+const userUrl = userProfile({ id: '123' });
+console.log(userUrl); // '/users/123'
 
-const blogUrl = blog();
-console.log(blogUrl); // Output: '/blog'
+const productUrl = productDetail({ id: '456' });
+console.log(productUrl); // '/products/456'
 
-const vehiculeUrl = vehicule({ id: '123' });
-console.log(vehiculeUrl); // Output: '/vehicule/123'
+const productListUrl = productList();
+console.log(productListUrl); // '/products'
 
-const multiSlugUrl = multiSlug({ slug1: 'foo', slug2: 'bar' });
-console.log(multiSlugUrl); // Output: '/tata/foo/toto/bar'
+const reviewUrl = productReview({ id: '456', reviewId: '789' });
+console.log(reviewUrl); // '/products/456/review/789'
