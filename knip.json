@@ -1,0 +1,4 @@
+{
+  "entry": ["**/*.ts", "!router.ts"],
+  "project": ["**/*.ts"]
+}
